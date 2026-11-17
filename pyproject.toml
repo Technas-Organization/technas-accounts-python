@@ -1,0 +1,31 @@
+[build-system]
+requires = ["hatchling>=1.21"]
+build-backend = "hatchling.build"
+
+[project]
+name = "technas-accounts"
+dynamic = ["version"]
+description = "Technas Accounts: resolve, read and manage your app's users from a Python server. The thin package for accounts only; `technas` bundles every product."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+authors = [{ name = "Technas" }]
+dependencies = ["httpx>=0.24,<1"]
+keywords = ["technas", "accounts", "users", "sign-in", "whatsapp", "openid connect"]
+classifiers = ["Programming Language :: Python :: 3", "Typing :: Typed"]
+
+[project.optional-dependencies]
+test = ["pytest>=7", "pytest-asyncio>=0.21"]
+
+[project.urls]
+Homepage = "https://github.com/Technas-Organization/technas-accounts-python"
+
+[tool.hatch.version]
+path = "src/technas_accounts/_version.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/technas_accounts"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
