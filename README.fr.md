@@ -6,7 +6,8 @@ rôles, désactiver un compte. Le même secret que Technas Pay. [Read in English
 
 C'est le **paquet mince, pour les comptes seuls**. Vous voulez tous les produits Technas en une
 installation ? Prenez [`technas`](https://github.com/Technas-Organization/technas-python), qui
-réunit ce paquet et `technas-pay` derrière un seul client.
+réunit ce paquet, les paiements (`technas-pay`), les parcours WhatsApp, l'IA et la voix derrière un
+seul client. Ce qu'on construit avec : [technas.fr/sdk](https://technas.fr/sdk).
 
 ## Installer
 
